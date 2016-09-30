@@ -13,7 +13,7 @@ Make sure you meet the "[Ushahidi coding standards](https://wiki.ushahidi.com/pa
 If writing front-end code, use the [Ushahidi pattern library ](https://github.com/ushahidi/platform-pattern-library)
 
 ## Submit
-
+Open your fork on github and make a pull request
 
 # Join Ushahidi community
 Join the discussion on our [forum](http://forums.ushahidi.com/)
