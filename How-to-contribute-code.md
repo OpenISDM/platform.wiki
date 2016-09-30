@@ -5,7 +5,10 @@ Because Ushahidi v3 is a rebuild from the ground and still under developing, cod
 * Say hi to Ushahidi’s developers, let them know what you’d like to work on (front end, back end, etc), and chat about what could be suitable for you.
 * There are some issues on github tagged "[Community Task](https://github.com/ushahidi/platform/labels/Community%20Task)". We can choose to work on them. 
 
-***
+
+### My pull request experience
+Add a feature about display collection name in popup window of markers.
+https://github.com/ushahidi/platform/pull/1070
 
 ## Create New Branch
 Branch name “some-task” is a short description without spaces of what this task is (e.g. “visualise-data”).
