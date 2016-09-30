@@ -7,6 +7,7 @@ Because Ushahidi v3 is a rebuild from the ground and still under developing, cod
 
 
 **My pull request experience**
+
 Add a feature about display collection name in popup window of markers.
 * May 5: 1st PR
 * May 10: tell me to modify code to conform their coding style
