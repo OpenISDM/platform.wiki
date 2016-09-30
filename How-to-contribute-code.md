@@ -24,6 +24,8 @@ If writing front-end code, use the "[Ushahidi pattern library ](https://github.c
 ## Submit
 Open your fork on github and make a pull request to Ushahidi's github.
 
+***
+
 # Join Ushahidi community
 * Join the discussion on our [forum](http://forums.ushahidi.com/)
 * Gitter at [ushahidi/Community](https://gitter.im/ushahidi/Community) 
