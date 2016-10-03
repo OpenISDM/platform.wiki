@@ -5,15 +5,6 @@ Because Ushahidi v3 is a rebuild from the ground and still under developing, cod
 * Say hi to Ushahidi’s developers, let them know what you’d like to work on (front end, back end, etc), and chat about what could be suitable for you.
 * There are some issues on github tagged "[Community Task](https://github.com/ushahidi/platform/labels/Community%20Task)". We can choose to work on them. 
 
-
-**My pull request experience**
-
-Add a feature about display collection name in popup window of markers.
-* May 5: 1st PR
-* May 10: tell me to modify code to conform their coding style
-* May 11: 2nd PR
-* Sep: reply " can't integrate this with our UI at this stage. You're obviously welcome to keep it on your fork though"
-
 ## Create New Branch
 Branch name “some-task” is a short description without spaces of what this task is (e.g. “visualise-data”).
 
@@ -23,6 +14,14 @@ If writing front-end code, use the "[Ushahidi pattern library ](https://github.c
 
 ## Submit
 Open your fork on github and make a pull request to Ushahidi's github.
+
+**My pull request experience**
+
+Add a feature about display collection name in popup window of markers.
+* May 5: 1st PR
+* May 10: tell me to modify code to conform their coding style
+* May 11: 2nd PR
+* Sep: reply " can't integrate this with our UI at this stage. You're obviously welcome to keep it on your fork though"
 
 ***
 
