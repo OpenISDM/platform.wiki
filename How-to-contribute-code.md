@@ -15,7 +15,7 @@ If writing front-end code, use the "[Ushahidi pattern library ](https://github.c
 ## Submit
 Open your fork on github and make a pull request to Ushahidi's github.
 
-**My pull request experience**
+* **My pull request experience**
 
 Add a feature about display collection name in popup window of markers.
 * May 5: 1st PR
