@@ -23,6 +23,8 @@ Add a feature about display collection name in popup window of markers.
 * May 11: 2nd PR
 * Sep: reply " can't integrate this with our UI at this stage. You're obviously welcome to keep it on your fork though"
 
+
+# Plugins
 ***
 
 # Join Ushahidi community
