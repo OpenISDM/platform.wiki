@@ -24,3 +24,8 @@ Front: maps/post-detail-controller , endpoints -> Backend: GeoJSON
 * Write in javascript and angularJS.
 * /app : controller
 * /server/www/ : front-end html (created by gulp)
+
+# HOW TO
+* connect to database directly
+
+* add language localiztion
