@@ -13,6 +13,8 @@ https://wiki.ushahidi.com/display/WIKI/Code+Organisation
 * /app : controller
 * /server/www/ : front-end html (created by gulp)
 
+***
+
 For example
 * Index page
 
@@ -22,6 +24,17 @@ Front: maps, post-view-map-directive <-> Backend: GeoJSONCollection
 Front: maps, post-detail-controller <-> Backend: GeoJSON
 
 # HOW TO
+* build development environment
+https://github.com/ushahidi/docs.ushahidi.com/tree/gh-pages/install
+Use vagrant to setup local environment. Read linux setup when running on server.
+
 * connect to database directly
 
 * add language localiztion
+ushahidi use transfix as its localization control and development platform. 
+1. Register into the webpage https://www.transifex.com/ushahidi/ushahidi-v3/
+1. http://docs.transifex.com/client/init/ set TX account/password
+1. `gulp transifex-download` to download language files
+1. Also, can contribute translation through the page
+
+
