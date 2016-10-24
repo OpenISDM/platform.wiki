@@ -32,7 +32,7 @@ Use vagrant to setup local environment. Read linux setup when running on server.
 
 ## connect to local database 
 Download `MySQLWorkbench` and setup as below
-
+![](https://github.com/yuchenglin/Leaflet-Map-Practice/blob/master/ushahidi_database_setup.png?raw=true)
 
 ## add language localization
 ushahidi use transfix as its localization control and development platform.
