@@ -26,7 +26,7 @@ Add a feature about display collection name in popup window of markers.
 
 
 # Plugins
-?????
+The official haven't written documents about how to build a plugin and what's rule to conform
 ***
 
 # Join Ushahidi community
