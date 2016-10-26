@@ -27,6 +27,8 @@ Front: maps, post-detail-controller <-> Backend: GeoJSON
 ## build development environment
 
 https://github.com/ushahidi/docs.ushahidi.com/tree/gh-pages/install
+or
+https://www.ushahidi.com/support/install-ushahidi
 
 Use vagrant to setup local environment. Read linux setup when running on server.
 
