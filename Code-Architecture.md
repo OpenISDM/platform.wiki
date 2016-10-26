@@ -45,4 +45,14 @@ ushahidi use transfix as its localization control and development platform.
 
 1. Also, can contribute translation through the page
 
-
+## keep feature branch up to date
+```
+git checkout develop
+git pull (from upstream)
+git push (to origin OpenISDM)
+```
+```
+git checkout feature/branch
+git pull origin develop
+```
+http://stackoverflow.com/questions/20101994/git-pull-from-master-into-the-development-branch
