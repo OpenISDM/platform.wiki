@@ -1,3 +1,5 @@
+> Some branch might be behind the latest official branch too much, but the modified parts of the branch might give you some ideas. 
+
 ## tser-ies
 This branch is for TSER project of IES. This follows the latest official **develop** branch and includes branch **feature/vms-authentication**. Also, this branch is running on IIS server which is needed to maintain.
 
@@ -22,5 +24,3 @@ The simple practice to change the marker's style and content. However, the lates
 
 ## feature/display-collections
 Can show process name in markers' popup windows. This branch is extended from branch feature/custom-marker. And **it's the branch I try to contribute to ushahidi.**
-
-> Some branch might be behind the latest official branch too much, but the modified parts of the branch might give you some ideas. 
