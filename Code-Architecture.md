@@ -47,6 +47,8 @@ ushahidi use transfix as its localization control and development platform.
 
 1. Also, can contribute translation through the page
 
+**Manual update: Go to platform-client `server/www/locales/...`**
+
 ## keep feature branch up to date
 ```
 git checkout develop
