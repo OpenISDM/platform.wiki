@@ -58,3 +58,8 @@ git checkout feature/branch
 git pull origin develop
 ```
 http://stackoverflow.com/questions/20101994/git-pull-from-master-into-the-development-branch
+
+## trace ushahidi api
+Use Browser's inspector and turn on the `network` section. You can trace the request and response http packets
+Below is the API to create a new survey I provided to IES.
+https://www.evernote.com/l/AEZf8RC7LktIhL0HcWT06xsWsvLeMHEQryc
