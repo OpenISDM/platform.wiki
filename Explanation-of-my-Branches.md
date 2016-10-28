@@ -1,7 +1,7 @@
 > Some branch might be behind the latest official branch too much, but the modified parts of the branch might give you some ideas. 
 
 ## tser-ies
-This branch is for TSER project of IES. This follows the latest official **develop** branch and includes branch **feature/vms-authentication**. Also, this branch is running on IIS server which is needed to maintain.
+This branch is for TSER project of IES. This follows the latest official **develop** branch and includes branch **feature/vms-authentication** and subtle modification. Also, this branch is running on IIS server which is needed to maintain.
 
 * Front-end url: http://ies-tser.iis.sinica.edu.tw/views/map
 
