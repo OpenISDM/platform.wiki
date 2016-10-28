@@ -1,21 +1,19 @@
 Official Architecture Tutorial
 https://wiki.ushahidi.com/display/WIKI/Code+Organisation
 
-# platform (Backend)
+# appendix of platform (Backend)
 * Write in php. Based on Kohana and Clean Architecture.
 * bundle.js is a auto-generate file (gulp compile whole script as a bundle)
 * /migrations to describe and implement database ordered by time
 
 `bin/update` to update database after every pull and merge
 
-# platform-client (Front-end)
+# appendix of platform-client (Front-end) 
 * Write in javascript and angularJS.
 * /app : controller
-* /server/www/ : front-end html (created by gulp)
+* /server/www/ : front-end html (created by gulp build)
 
-***
-
-For example
+**For example**
 * Index page
 
 Front: maps, post-view-map-directive <-> Backend: GeoJSONCollection
