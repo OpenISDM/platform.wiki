@@ -1,2 +1,2 @@
-#Welcome to Ushahidi+ Wiki 
+#Welcome to Ushahidi+
 ###Developed by OpenISDM
