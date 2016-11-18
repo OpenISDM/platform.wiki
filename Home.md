@@ -1,2 +1,2 @@
 #Welcome to Ushahidi+ Wiki 
-##Developed by OpenISDM!
+###          Developed by OpenISDM!
