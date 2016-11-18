@@ -1,1 +1,1 @@
-Welcome to Ushahidi+ Developed by OpenISDM!
+#Welcome to Ushahidi+ Developed by OpenISDM!
