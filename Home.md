@@ -1,1 +1,1 @@
-Welcome to the OpenISDM Ushahidi wiki!
+Welcome to Ushahidi^{+} developed by OpenISDM!
