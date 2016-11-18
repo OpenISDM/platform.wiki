@@ -1,1 +1,2 @@
-Welcome to the platform wiki!
+# Welcome to Ushahidi+ 
+## Developed by OpenISDM
